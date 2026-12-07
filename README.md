@@ -1,3 +1,5 @@
+> **Archived (2026-12-07).** The site is no longer hosted; this repository is kept read-only for reference.
+
 # Andreas' Memorial
 
 A small, private web page for a memorial gathering. Guests scan a QR code, read a short notice
